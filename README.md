@@ -102,3 +102,7 @@ Bu depo, bu zafiyetleri tespit eden modüler bir Python motoru içerir:
 ---
 > [!IMPORTANT]
 > **Etik Uyarı:** Bu materyal yalnızca akademik araştırma ve siber savunma farkındalığı içindir.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
